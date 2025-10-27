@@ -1,0 +1,59 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "playwright": "^1.56.1",
+    "playwright-bdd": "^8.4.1"
+  },
+  "name": "learning-playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "ansi-regex": "^5.0.1",
+    "braces": "^3.0.3",
+    "buffer-from": "^1.1.2",
+    "class-transformer": "^0.5.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0",
+    "emoji-regex": "^8.0.0",
+    "fast-glob": "^3.3.3",
+    "fastq": "^1.19.1",
+    "fill-range": "^7.1.1",
+    "glob-parent": "^5.1.2",
+    "is-extglob": "^2.1.1",
+    "is-fullwidth-code-point": "^3.0.0",
+    "is-glob": "^4.0.3",
+    "is-number": "^7.0.0",
+    "lodash.sortby": "^4.7.0",
+    "luxon": "^3.7.2",
+    "merge2": "^1.4.1",
+    "micromatch": "^4.0.8",
+    "mime-db": "^1.54.0",
+    "mime-types": "^3.0.1",
+    "picomatch": "^2.3.1",
+    "playwright-core": "^1.56.1",
+    "queue-microtask": "^1.2.3",
+    "reflect-metadata": "^0.2.2",
+    "regexp-match-indices": "^1.0.2",
+    "regexp-tree": "^0.1.27",
+    "reusify": "^1.1.0",
+    "run-parallel": "^1.2.0",
+    "source-map": "^0.6.1",
+    "source-map-support": "^0.5.21",
+    "string-width": "^4.2.3",
+    "strip-ansi": "^6.0.1",
+    "to-regex-range": "^5.0.1",
+    "uuid": "^11.0.5",
+    "xmlbuilder": "^15.1.1"
+  },
+  "scripts": {
+    "bddgen": "npx bddgen",
+    "test": "npx playwright test",
+    "test:all": "npm run bddgen && npm run test"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
